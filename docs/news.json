@@ -1,8 +1,14 @@
 {
- "updated": "2026-11-27T14:31:02.786513+00:00",
- "sources_ok": 4,
+ "updated": "2026-11-28T13:47:05.232549+00:00",
+ "sources_ok": 3,
  "sources_total": 5,
  "items": [
+  {
+   "title": "Pearl Launches Practice Intelligence Dental AI in Canada",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/pearl-launches-practice-intelligence-dental-ai-in-canada/",
+   "time": "2026-11-28T07:09:36+00:00"
+  },
   {
    "title": "Supporting a minimally invasive approach to early caries management",
    "source": "Dentistry.co.uk",
@@ -1196,12 +1202,6 @@
    "source": "Dentistry Today",
    "link": "https://www.dentistrytoday.com/phoenix-dental-agency-launches-social-studio-for-dentists/",
    "time": "2026-11-04T16:42:00+00:00"
-  },
-  {
-   "title": "Dr. Cesar Tapia Awarded American College of Dentists Fellowship",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/dr-cesar-tapia-awarded-american-college-of-dentists-fellowship/",
-   "time": "2026-11-04T16:32:49+00:00"
   }
  ]
 }
