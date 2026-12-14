@@ -1,8 +1,74 @@
 {
- "updated": "2026-12-13T19:39:18.010857+00:00",
+ "updated": "2026-12-14T21:52:20.164721+00:00",
  "sources_ok": 4,
  "sources_total": 5,
  "items": [
+  {
+   "title": "CMA interim report – can patients really behave like consumers?",
+   "source": "Dentistry.co.uk",
+   "link": "https://dentistry.co.uk/2026/12/14/cma-interim-report-can-patients-really-behave-like-consumers/",
+   "time": "2026-12-14T08:11:00+00:00"
+  },
+  {
+   "title": "AmeraLabs introduces new dental resins for 3D printing",
+   "source": "Dental Tribune",
+   "link": "https://www.dental-tribune.com/news/ameralabs-introduces-new-dental-resins-for-3d-printing/",
+   "time": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "title": "Treeline Dental Care celebrates launch of new Lincoln Suite",
+   "source": "Dentistry.co.uk",
+   "link": "https://dentistry.co.uk/2026/12/14/treeline-dental-care-celebrates-launch-of-new-lincoln-suite/",
+   "time": "2026-12-14T07:05:00+00:00"
+  },
+  {
+   "title": "FREE CE WEBINAR ALERT! Tomorrow at 8 PM (ET)",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/free-ce-webinar-alert-tomorrow-at-8-pm-et/",
+   "time": "2026-12-14T06:26:46+00:00"
+  },
+  {
+   "title": "“Progress, Not Perfection”: Dr. Jacob Dent on Desensitization, Sensory-Friendly Care, and Restorative Shortcuts for Special Needs Patients",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/progress-not-perfection-dr-jacob-dent-on-desensitization-sensory-friendly-care-and-restorative-shortcuts-for-special-needs-patients/",
+   "time": "2026-12-14T06:12:34+00:00"
+  },
+  {
+   "title": "DT Flossin’: Inside the Practice — Dr. Todd Snyder",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/dt-flossin-inside-the-practice-dr-todd-snyder/",
+   "time": "2026-12-14T06:11:07+00:00"
+  },
+  {
+   "title": "Bioactive Restorative Materials: Preserving Tooth Structure",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/bioactive-restorative-materials-preserving-tooth-structure/",
+   "time": "2026-12-14T06:10:50+00:00"
+  },
+  {
+   "title": "Trust AI Introduces Tala, an AI Holographic Dental Receptionist",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/trust-ai-introduces-tala-an-ai-holographic-dental-receptionist/",
+   "time": "2026-12-14T05:51:51+00:00"
+  },
+  {
+   "title": "Long Island Oral Surgery Practice Relocates to Roslyn",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/long-island-oral-surgery-practice-relocates-to-roslyn/",
+   "time": "2026-12-14T05:18:00+00:00"
+  },
+  {
+   "title": "Stabili-Teeth: A Six-Implant, Fixed Full-Arch Protocol Built to Reach More Patients",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/stabili-teeth-a-six-implant-fixed-full-arch-protocol-built-to-reach-more-patients/",
+   "time": "2026-12-14T05:01:08+00:00"
+  },
+  {
+   "title": "Pediatric Dental Care of Memphis Welcomes Dr. Trent Johnson",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/pediatric-dental-care-of-memphis-welcomes-dr-trent-johnson/",
+   "time": "2026-12-14T04:24:00+00:00"
+  },
   {
    "title": "Aesthetic composite rehabilitation using a no-preparation technique on natural teeth and a single implant",
    "source": "Dental Tribune",
@@ -10,10 +76,10 @@
    "time": "2026-12-11T17:57:12+00:00"
   },
   {
-   "title": "Bioactive Restorative Materials: Preserving Tooth Structure",
+   "title": "Recalibrate: How AI Is Finding Dental Patients Before They Visit",
    "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/bioactive-restorative-materials-preserving-tooth-structure/",
-   "time": "2026-12-11T17:10:50+00:00"
+   "link": "https://www.dentistrytoday.com/recalibrate-how-ai-is-finding-dental-patients-before-they-visit/",
+   "time": "2026-12-11T17:02:37+00:00"
   },
   {
    "title": "Risk-based dental recalls could free up 200,000 NHS appointments, says CDO",
@@ -106,22 +172,10 @@
    "time": "2026-12-10T07:50:32+00:00"
   },
   {
-   "title": "DT Flossin’: Inside the Practice — Dr. Todd Snyder",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/dt-flossin-inside-the-practice-dr-todd-snyder/",
-   "time": "2026-12-10T07:10:07+00:00"
-  },
-  {
    "title": "SprintRay expands beyond 3D printing with connected digital dentistry platform unveiled at 3DNext 2026",
    "source": "Dentistry.co.uk",
    "link": "https://dentistry.co.uk/2026/12/10/sprintray-expands-beyond-3d-printing-with-connected-digital-dentistry-platform-unveiled-at-3dnext-2026/",
    "time": "2026-12-10T06:11:00+00:00"
-  },
-  {
-   "title": "Recalibrate: How AI Is Finding Dental Patients Before They Visit",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/recalibrate-how-ai-is-finding-dental-patients-before-they-visit/",
-   "time": "2026-12-09T17:02:37+00:00"
   },
   {
    "title": "Oral Genome Receives U.S. Patent Allowance for Innovative Salivary Testing Technology",
@@ -1148,60 +1202,6 @@
    "source": "Dentistry Today",
    "link": "https://www.dentistrytoday.com/tuesday-morning-reflections-with-dr-silverman-15/",
    "time": "2026-11-17T15:27:19+00:00"
-  },
-  {
-   "title": "Dentsply Sirona Supports Ultrasonic Instrumentation Education at Fresno City College",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/dentsply-sirona-supports-ultrasonic-instrumentation-education-at-fresno-city-college/",
-   "time": "2026-11-17T15:26:45+00:00"
-  },
-  {
-   "title": "Operation Smile and ISAPS Partner on Surgical Education",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/operation-smile-and-isaps-partner-on-surgical-education/",
-   "time": "2026-11-17T15:20:14+00:00"
-  },
-  {
-   "title": "Pearl Street Dental Partners Expands Greater Houston Presence",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/pearl-street-dental-partners-expands-greater-houston-presence/",
-   "time": "2026-11-17T15:13:09+00:00"
-  },
-  {
-   "title": "Southern Orthodontic Partners Names Sarah Sharfstein COO",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/southern-orthodontic-partners-names-sarah-sharfstein-coo/",
-   "time": "2026-11-17T15:05:24+00:00"
-  },
-  {
-   "title": "Community Dental Services are submitting wait list data, but where is the result?",
-   "source": "Dentistry.co.uk",
-   "link": "https://dentistry.co.uk/2026/11/17/community-dental-services-are-submitting-wait-list-data-but-where-is-the-result/",
-   "time": "2026-11-17T09:02:00+00:00"
-  },
-  {
-   "title": "Beyond dental applications: Why broader 3D printing insights matter",
-   "source": "Dental Tribune",
-   "link": "https://www.dental-tribune.com/news/beyond-dental-applications-why-broader-am-insights-matter/",
-   "time": "2026-11-17T08:32:26+00:00"
-  },
-  {
-   "title": "The secret life of a dental nurse",
-   "source": "Dentistry.co.uk",
-   "link": "https://dentistry.co.uk/2026/11/17/the-secret-life-of-a-dental-nurse/",
-   "time": "2026-11-17T08:21:53+00:00"
-  },
-  {
-   "title": "ESTELITE ASTERIA: The science behind natural-looking restorations",
-   "source": "Dentistry.co.uk",
-   "link": "https://dentistry.co.uk/2026/11/17/estelite-asteria-the-science-behind-natural-looking-restorations-2/",
-   "time": "2026-11-17T07:19:00+00:00"
-  },
-  {
-   "title": "Saro Hatzakortzian of Alien Milling on Dental Innovations",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/saro-hatzakortzian-of-alien-milling-technologies-on-dental-milling-zirconia-innovations/",
-   "time": "2026-11-16T15:29:02+00:00"
   }
  ]
 }
