@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-26T11:22:49.485803+00:00",
+ "updated": "2026-12-27T11:31:19.328078+00:00",
  "sources_ok": 4,
  "sources_total": 5,
  "items": [
+  {
+   "title": "OsteoGen Plug Offers a New Approach to Third Molar Grafting",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/osteogen-plug-offers-a-new-approach-to-third-molar-grafting/",
+   "time": "2026-12-27T11:11:00+00:00"
+  },
   {
    "title": "Avēsis Acquired by Enduring Ventures, Names New CEO",
    "source": "Dentistry Today",
@@ -1196,12 +1202,6 @@
    "source": "Dentistry Today",
    "link": "https://www.dentistrytoday.com/ktr-crowns-rebrands-and-launches-new-website/",
    "time": "2026-11-26T06:06:00+00:00"
-  },
-  {
-   "title": "Owandy Radiology to Debut AI Segmentation to QuickVision 3D Implant Planning Software at GNYDM",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/owandy-radiology-to-debut-ai-segmentation-to-quickvision-3d-implant-planning-software-at-gnydm/",
-   "time": "2026-11-25T20:17:44+00:00"
   }
  ]
 }
