@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-28T13:48:36.122442+00:00",
+ "updated": "2026-12-29T13:13:14.182261+00:00",
  "sources_ok": 4,
  "sources_total": 5,
  "items": [
+  {
+   "title": "AI reconstruction of complete denture bases: Overcoming the limits of intra-oral scanning",
+   "source": "Dental Tribune",
+   "link": "https://www.dental-tribune.com/news/ai-reconstruction-of-complete-denture-bases-overcoming-the-limits-of-intra-oral-scanning/",
+   "time": "2026-12-29T07:59:33+00:00"
+  },
+  {
+   "title": "4 Digital Content Trends for 2027",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/4-digital-content-trends-for-2027/",
+   "time": "2026-12-29T06:00:00+00:00"
+  },
+  {
+   "title": "Reach Partners With Dr. Scott Leune for Dental Staffing",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/reach-partners-with-dr-scott-leune-for-dental-staffing/",
+   "time": "2026-12-29T03:45:00+00:00"
+  },
   {
    "title": "MI Society brings together international experts to discuss ontology in cariology",
    "source": "Dental Tribune",
@@ -20,6 +38,12 @@
    "source": "Dentistry.co.uk",
    "link": "https://dentistry.co.uk/2026/12/28/reflections-on-the-dental-sales-market-review/",
    "time": "2026-12-28T07:56:00+00:00"
+  },
+  {
+   "title": "Inside Aidite: Digital Dentistry, Advanced Materials & 3D Printing",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/inside-aidite-digital-dentistry-advanced-materials-3d-printing/",
+   "time": "2026-12-28T07:25:07+00:00"
   },
   {
    "title": "Phrozen Dental introduces V-CURE for faster, more consistent post-polymerisation",
@@ -46,16 +70,16 @@
    "time": "2026-12-28T05:45:00+00:00"
   },
   {
+   "title": "Avēsis Acquired by Enduring Ventures, Names New CEO",
+   "source": "Dentistry Today",
+   "link": "https://www.dentistrytoday.com/avesis-acquired-by-enduring-ventures-names-new-ceo/",
+   "time": "2026-12-28T04:11:00+00:00"
+  },
+  {
    "title": "OsteoGen Plug Offers a New Approach to Third Molar Grafting",
    "source": "Dentistry Today",
    "link": "https://www.dentistrytoday.com/osteogen-plug-offers-a-new-approach-to-third-molar-grafting/",
    "time": "2026-12-27T11:11:00+00:00"
-  },
-  {
-   "title": "Avēsis Acquired by Enduring Ventures, Names New CEO",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/avesis-acquired-by-enduring-ventures-names-new-ceo/",
-   "time": "2026-12-26T06:11:00+00:00"
   },
   {
    "title": "DentiMax’s Alicia Dieujuste Discusses AI and Dental Software",
@@ -344,12 +368,6 @@
    "source": "Dentistry Today",
    "link": "https://www.dentistrytoday.com/jazz-imaging-sensors-designed-to-deliver-high-quality/",
    "time": "2026-12-17T17:24:42+00:00"
-  },
-  {
-   "title": "Inside Aidite: Digital Dentistry, Advanced Materials & 3D Printing",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/inside-aidite-digital-dentistry-advanced-materials-3d-printing/",
-   "time": "2026-12-17T16:25:07+00:00"
   },
   {
    "title": "42 North Dental Appoints Three Senior Vice Presidents",
@@ -1184,24 +1202,6 @@
    "source": "Dentistry Today",
    "link": "https://www.dentistrytoday.com/convergent-dental-ceo-to-present-on-laser-dentistry-innovation/",
    "time": "2026-11-27T07:51:56+00:00"
-  },
-  {
-   "title": "Dentally Pulse: the AI intelligence layer behind a successful dental workflow",
-   "source": "Dentistry.co.uk",
-   "link": "https://dentistry.co.uk/2026/11/27/dentally-pulse-the-ai-intelligence-layer-behind-a-successful-dental-workflow/",
-   "time": "2026-11-27T07:35:00+00:00"
-  },
-  {
-   "title": "Upcoming roots Symposium to explore advances in contemporary endodontics",
-   "source": "Dental Tribune",
-   "link": "https://www.dental-tribune.com/news/upcoming-roots-symposium-to-explore-advances-in-contemporary-endodontics/",
-   "time": "2026-11-26T12:25:49+00:00"
-  },
-  {
-   "title": "Curve Dental to Launch Integrated Phone System, Curve Voice",
-   "source": "Dentistry Today",
-   "link": "https://www.dentistrytoday.com/curve-dental-to-launch-integrated-phone-system-curve-voice/",
-   "time": "2026-11-26T11:11:00+00:00"
   }
  ]
 }
